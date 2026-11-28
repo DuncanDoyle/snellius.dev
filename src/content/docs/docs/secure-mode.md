@@ -83,7 +83,7 @@ httpRoute:
 ```
 
 ```sh
-helm install ui oci://ghcr.io/duncandoyle/charts/snellius --version 0.9.2 \
+helm install ui oci://ghcr.io/duncandoyle/charts/snellius --version 0.9.3 \
   -n snellius --create-namespace -f values.yaml
 ```
 

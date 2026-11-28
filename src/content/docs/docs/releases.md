@@ -5,6 +5,12 @@ description: What changes for you in each Snellius release, and what to do befor
 
 This page covers the changes you see in the UI and in the chart. The [upgrade notes](https://github.com/DuncanDoyle/snellius#upgrade-notes) in the repository also list API and extension changes.
 
+## v0.9.3
+
+- **Route names.** Route tables in section cards keep the route name readable at every window width. At 1280 px, names in **Routes not attached** were not visible.
+- **Narrow windows.** Gateway and ListenerSet pages no longer scroll sideways.
+- No chart values, flags or API fields change. Upgrade with `--version 0.9.3`.
+
 ## v0.9.2: detail page layout
 
 - **Section cards.** Route, Gateway, ListenerSet, policy, backend and finding pages show their sections as cards, in one fixed order: what leads to the object first, then its status, its own configuration, runtime, the policies that name it, and related objects. On pages with tabs, the cards are on the **Overview** tab. See [Detail pages](/docs/explore/#detail-pages).
