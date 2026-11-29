@@ -15,7 +15,7 @@ Each problem is a finding. A finding has:
 - **A code**, such as `KGWUI-013`. Codes are stable across releases, so you can search for them and link to them.
 - **A severity.** An error turns the install red and a warning turns it yellow. Info never changes the state on its own.
 - **Evidence**: the objects involved, the conditions or metrics that raised it, and since when.
-- **A fix**: what to change. Some findings also list next-step commands filled in for your install. Snellius never runs them.
+- **A fix**: what to change. Some findings also list next-step commands filled in for your install, ready for you to run. Snellius only reads your cluster, so it leaves the change to you.
 
 "Learn more" on a finding opens its entry in the finding reference in the Snellius repository, for the version you run. The same reference is on this site under [Finding codes](/docs/findings/).
 

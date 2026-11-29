@@ -31,7 +31,7 @@ This page covers the changes you see in the UI and in the chart. The [upgrade no
 - **Policy pages.** Each install has a **Policies** tab, and each policy has its own page: targets as written, kgateway's status per ancestor, configuration by feature and the YAML. See [Policies](/docs/policies/).
 - **Policies on other pages.** Gateway, ListenerSet, route and backend pages list the policies that target them. Depending on the kind, they also list the policies that target a parent, or that kgateway reports attached there. An expanded listener row lists the policies that name that listener.
 - **Source tags.** Every policy value is tagged Declared, Reported, Inferred or Unknown.
-- **Not by precedence.** Snellius never says which policy applies or wins. The list is sorted by namespace and name.
+- **kgateway decides precedence.** Snellius shows where kgateway reports each policy accepted and attached, instead of computing its own winner that could differ from kgateway's. The list is sorted by namespace and name.
 - **Rejected policies.** A policy that kgateway rejects now raises [KGWUI-002](/docs/findings/#kgwui-002) on kgateway 2.3, 2.4 and 2.5, instead of "Not yet processed" (KGWUI-003). On 2.5, a policy whose target is not found raises [KGWUI-016](/docs/findings/#kgwui-016) instead. A DirectResponse can raise KGWUI-002 too.
 - **Saved finding links.** The ID of a policy's KGWUI-002 changes once, so a saved link to one answers `404`.
 - **Secure mode.** To see a policy's KGWUI-002, a restricted viewer now needs to read every object it rests on, such as the Gateway, not only the policy.
