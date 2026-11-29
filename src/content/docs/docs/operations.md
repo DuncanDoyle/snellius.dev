@@ -23,7 +23,7 @@ In [secure mode](/docs/secure-mode/), each restricted viewer's page needs permis
 
 ## Audit stream
 
-Snellius writes audit records as JSON lines on stdout, each with `"log":"snellius.audit"`. Operational logs use a different format. Snellius does not store, rotate or sign the records. Keep and protect them in your log collector or SIEM.
+Snellius writes audit records as JSON lines on stdout, each with `"log":"snellius.audit"`. Operational logs use a different format. Snellius hands the records, unsigned, to your log collector or SIEM, so they follow the storage, rotation and protection you already have there. Set those up in your collector.
 
 Select the levels with `--audit-levels`, or the chart value `audit.levels`. The default is `security,agent,reads,summaries`.
 
